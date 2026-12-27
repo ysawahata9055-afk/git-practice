@@ -1,0 +1,19 @@
+# Git Practice
+
+GitとGitHubの練習用リポジトリです。
+
+## 開発環境
+
+- Windows 11
+- Visual Studio Code
+- Python
+- Git
+- GitHub
+
+## 練習内容
+
+- Gitの基本操作
+- commit
+- push
+- pull
+- branch
