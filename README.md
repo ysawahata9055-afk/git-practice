@@ -28,3 +28,8 @@ GitとGitHubの練習用リポジトリです。
 
 - feature/practice ブランチを作成
 - ブランチ上での変更を練習中
+
+## pullの練習
+
+- GitHub上でREADME.mdを編集
+- pullでローカルに変更を取り込む
