@@ -17,3 +17,9 @@ GitとGitHubの練習用リポジトリです。
 - push
 - pull
 - branch
+
+## 学習記録
+
+- GitHubリポジトリを作成
+- 初回コミットを実施
+- GitHubへのpushに成功
