@@ -23,3 +23,8 @@ GitとGitHubの練習用リポジトリです。
 - GitHubリポジトリを作成
 - 初回コミットを実施
 - GitHubへのpushに成功
+
+## ブランチの練習
+
+- feature/practice ブランチを作成
+- ブランチ上での変更を練習中
